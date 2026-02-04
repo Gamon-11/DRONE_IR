@@ -1,0 +1,11 @@
+dataset: HIT-UAV
+train_ann: 01_MODEL_TRAINING/data/processed/HIT-UAV-coco/annotations/train.json
+val_ann: 01_MODEL_TRAINING/data/processed/HIT-UAV-coco/annotations/val.json
+test_ann: 01_MODEL_TRAINING/data/processed/HIT-UAV-coco/annotations/test.json
+images_root: 01_MODEL_TRAINING/data/processed/HIT-UAV-coco/images
+classes:
+  - Person
+  - Car
+  - Bicycle
+  - OtherVehicle
+num_classes: 4

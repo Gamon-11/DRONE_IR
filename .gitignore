@@ -1,0 +1,17 @@
+#data and outputs
+01_MODEL_TRAINING/data/
+01_MODEL_TRAINING/experiments/
+
+#venv
+01_MODEL_TRAINING/venv/
+.venv/
+
+# Caches Python
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Third-party repos
+01_MODEL_TRAINING/third_party/RT-DETR/

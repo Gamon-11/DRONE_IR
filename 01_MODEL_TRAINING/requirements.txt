@@ -1,0 +1,12 @@
+# Base utilities
+numpy
+opencv-python
+matplotlib
+pillow
+pyyaml
+tqdm
+
+# COCO tools (optional but useful for checks)
+pycocotools
+
+# Torch will be installed separately depending on your GPU/CUDA
